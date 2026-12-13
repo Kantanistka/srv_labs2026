@@ -39,7 +39,7 @@ int main() {
         return 1;
     }
 
-    const double maxSessionSec = 60.0; // Выход по истечении 60 сек
+    const double maxSessionSec = 60.0;
     const string stopSymbol = "/exit";
     clock_t startTime = clock();
 

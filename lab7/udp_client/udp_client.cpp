@@ -28,7 +28,7 @@ int main() {
         return 1;
     }
 
-    const double maxSessionSec = 60.0; // Лимит сессии в секундах
+    const double maxSessionSec = 60.0; //лимит сессии в секундах
     const string stopSymbol = "/exit";
     clock_t startTime = clock();
     string msg;

@@ -76,11 +76,10 @@ int main() {
 
     closesocket(listening);
 
-    // Таймаут на recv (200 мс), чтобы проверять общее время работы соединения
     DWORD timeoutMs = 200;
     setsockopt(clientSocket, SOL_SOCKET, SO_RCVTIMEO, (const char*)&timeoutMs, sizeof(timeoutMs));
 
-    const double maxConnectionSec = 60.0; // Выход по истечении 60 сек
+    const double maxConnectionSec = 60.0;
     const string stopSymbol = "/exit";
     clock_t startTime = clock();
     char buf[4096];

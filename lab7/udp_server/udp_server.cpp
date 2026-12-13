@@ -66,7 +66,7 @@ int main() {
         if (bytesIn == SOCKET_ERROR) {
             int err = WSAGetLastError();
             if (err == WSAETIMEDOUT) {
-                continue; // Просто проверяем таймер на следующей итерации
+                continue;
             }
             cerr << "Error receiving from client: " << err << endl;
             continue;
